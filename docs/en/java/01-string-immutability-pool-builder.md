@@ -256,9 +256,9 @@ For ordinary runtime concatenation, expect a resulting String value rather than 
 ```java
 StringBuilder summary = new StringBuilder();
 summary.append("Order Details:");
-summary.append("\\nBurger - ₹150");
-summary.append("\\nPizza - ₹300");
-summary.append("\\nTotal - ₹450");
+summary.append("\nBurger - ₹150");
+summary.append("\nPizza - ₹300");
+summary.append("\nTotal - ₹450");
 
 String result = summary.toString();
 System.out.println(result);
