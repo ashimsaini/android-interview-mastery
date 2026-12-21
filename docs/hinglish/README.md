@@ -18,11 +18,14 @@ Ye guide Android developers ko interviews ke liye concepts deeply samajhne mein 
 - [Memory, Stack, Heap, References, Object Lifecycle aur Garbage Collection](java/01-memory-references-and-gc.md)
 - [Pass-by-value aur Object References](java/02-pass-by-value-and-object-references.md)
 - [Shallow Copy aur Deep Copy](java/03-shallow-vs-deep-copy.md)
+- [String Immutability, String Pool, Equality, StringBuilder aur StringBuffer](java/01-string-immutability-pool-builder.md)
 
 ## Runnable examples
 
 - [Reference aur Garbage Collection](../../examples/java/ReferenceAndGcDemo.java)
 - [Shallow aur Deep Copy](../../examples/java/ShallowDeepCopyDemo.java)
+- [String concepts aur String Pool](../../examples/java/StringConceptsDemo.java)
+- [StringBuilder order summary](../../examples/java/StringBuilderOrderSummaryDemo.java)
 
 ## Interview answer ka structure
 
