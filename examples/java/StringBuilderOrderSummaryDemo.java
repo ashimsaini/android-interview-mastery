@@ -11,9 +11,9 @@ public class StringBuilderOrderSummaryDemo {
         StringBuilder summary = new StringBuilder(128);
 
         summary.append("Order Details:");
-        summary.append("\\nBurger - ₹150");
-        summary.append("\\nPizza - ₹300");
-        summary.append("\\nTotal - ₹450");
+        summary.append("\nBurger - ₹150");
+        summary.append("\nPizza - ₹300");
+        summary.append("\nTotal - ₹450");
 
         System.out.println(summary);
 
