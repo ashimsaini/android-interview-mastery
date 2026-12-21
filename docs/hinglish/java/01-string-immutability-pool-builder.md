@@ -255,9 +255,9 @@ Normal runtime concatenation mein resulting String value expect karo, lekin ye a
 ```java
 StringBuilder summary = new StringBuilder();
 summary.append("Order Details:");
-summary.append("\\nBurger - ₹150");
-summary.append("\\nPizza - ₹300");
-summary.append("\\nTotal - ₹450");
+summary.append("\nBurger - ₹150");
+summary.append("\nPizza - ₹300");
+summary.append("\nTotal - ₹450");
 
 String result = summary.toString();
 System.out.println(result);
