@@ -19,6 +19,7 @@ This guide helps Android developers prepare for interviews by building a strong 
 - [Pass-by-value and object references](java/02-pass-by-value-and-object-references.md)
 - [Shallow copy and deep copy](java/03-shallow-vs-deep-copy.md)
 - [String immutability, String Pool, equality, StringBuilder, and StringBuffer](java/01-string-immutability-pool-builder.md)
+- [Java Collections: Lists, Sets, Maps, ordering, and concurrency](java/04-java-collections-and-map-internals.md)
 
 ## Runnable examples
 
@@ -26,6 +27,7 @@ This guide helps Android developers prepare for interviews by building a strong 
 - [Shallow and deep copy](../../examples/java/ShallowDeepCopyDemo.java)
 - [String concepts and String Pool](../../examples/java/StringConceptsDemo.java)
 - [StringBuilder order summary](../../examples/java/StringBuilderOrderSummaryDemo.java)
+- [Java Collections mastery demo](../../examples/java/CollectionsMasteryDemo.java)
 
 ## Interview answer structure
 
